@@ -12,7 +12,7 @@
 
 ###
 
-<h4 align="left">Nom / Last name : COURRÈGES<br>Prénom / First name : Dominique<br>Surnom / Surname : Dumè<br><br>Etudes : Bachelore développeur informatique spécialisé dans le jeux vidéo<br>Ecole : Gaming Campus - Lyon<br>Classe : GTech 1<br><br>Diplôme : Brevet des collèges, BAC général</h4>
+<h4 align="left">Nom / Last name : COURRÈGES<br>Prénom / First name : Dominique<br>Surnom / Surname : Dumè<br><br>Etudes : Bachelore développeur informatique spécialisé dans le jeux vidéo<br>Ecole : Gaming Campus - Lyon<br>Classe : GTech 2<br><br>Diplôme : Brevet des collèges, BAC général</h4>
 
 ###
 
