@@ -45,7 +45,7 @@
 
 ###
 
-<h2 align="center">Mes langage utilisé / My used linguage</h2>
+<h2 align="center">Mes langages utilisé / My used linguage</h2>
 
 ###
 
